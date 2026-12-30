@@ -283,7 +283,7 @@ section{scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
 <section id="date"><div class="stars"></div><div class="eyebrow reveal" style="color:#f4d98c">Save the date</div>
 <div class="wd reveal">WEDNESDAY</div>
 <div class="bigdate reveal"><span class="dn">27</span><div class="mo"><b>JANUARY</b><b>2027</b></div></div>
-<div class="clock reveal"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" class="cr0"/><circle cx="60" cy="60" r="54" class="cr1"/></svg><div><small>MUHURAT</small><b>12:37</b><small>PM</small></div></div>
+<div class="clock reveal"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" class="cr0"/><circle cx="60" cy="60" r="54" class="cr1"/></svg><div><small>MUHURAT</small><b>12:31</b><small>PM</small></div></div>
 <p class="reveal cdt">The celebration begins in</p>
 <div class="cd reveal"><div><b id="dd">0</b><span>DAYS</span></div><div><b id="hh">0</b><span>HOURS</span></div><div><b id="mm">0</b><span>MINS</span></div><div><b id="sc">0</b><span>SECS</span></div></div>
 <a class="btn reveal" id="cal" href="#" style="background:#f4d98c;color:#5a0f2d">Add to Calendar</a></section>
@@ -301,16 +301,16 @@ section{scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
 <p class="reveal" style="font-size:12px;letter-spacing:3px;color:#f4d98c;font-weight:700">COME TO OUR MAMA'S WEDDING!</p>
 <div class="kids reveal"><span>Aishwaryaa</span><span>Shaurya</span><span>Akshara</span><span>Aaradyaa</span><span>Shivansh</span><span>Rajanandini</span><span>Rudra</span><span>Viraj</span><span>Yatendra</span></div>
 <p class="reveal" style="margin:24px 0 18px;line-height:1.7"><span class="script" style="font-size:40px;color:#f4d98c">With love</span><br>More &amp; Kale Family<br><span style="font-size:13px;opacity:.75">Tangadi &middot; Sangli</span></p>
-<a class="btn reveal" style="background:#f4d98c;color:#5a0f2d" target="_blank" href="https://wa.me/?text=We%20are%20getting%20married!%20Vinayak%20%26%20Aakanksha%20%7C%2027%20Jan%202027%2C%2012%3A37%20PM%20%7C%20Shree%20Mauli%20Mangal%20Karyalay%2C%20Mangasuli%2C%20Belagavi.%20Location%3A%20https%3A%2F%2Fmaps.app.goo.gl%2FtkKw4mhL8Aa49ArP6%3Fg_st%3Dic">Share on WhatsApp</a></section>
+<a class="btn reveal" style="background:#f4d98c;color:#5a0f2d" target="_blank" href="https://wa.me/?text=We%20are%20getting%20married!%20Vinayak%20%26%20Aakanksha%20%7C%2027%20Jan%202027%2C%2012%3A31%20PM%20%7C%20Shree%20Mauli%20Mangal%20Karyalay%2C%20Mangasuli%2C%20Belagavi.%20Location%3A%20https%3A%2F%2Fmaps.app.goo.gl%2FtkKw4mhL8Aa49ArP6%3Fg_st%3Dic">Share on WhatsApp</a></section>
 <audio id="bgm" loop preload="auto" src="music.mp3"></audio><button id="mus" onclick="toggleMus()" title="Music" aria-label="Music">&#9835;</button><button id="auto" onclick="toggleAuto()" title="Pause auto-scroll" aria-label="Pause auto-scroll">&#10074;&#10074;</button><div id="prog"></div><footer>Vinayak &amp; Aakanksha &middot; 27.01.2027</footer></div>
 <script>
 function openInv(){document.body.classList.add('opened');document.getElementById('cover').classList.add('open');document.body.style.overflow='auto';setTimeout(()=>shower(8),900)}
 document.body.style.overflow='hidden';
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});document.querySelectorAll('.reveal,.nm').forEach(x=>io.observe(x));
 ;
-const T=new Date('2027-01-27T12:37:00+05:30');
+const T=new Date('2027-01-27T12:31:00+05:30');
 function tick(){let d=Math.max(0,T-new Date());dd.textContent=Math.floor(d/864e5);hh.textContent=Math.floor(d%864e5/36e5);mm.textContent=Math.floor(d%36e5/6e4);sc.textContent=Math.floor(d%6e4/1e3)}tick();setInterval(tick,1000);
-cal.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text=Vinayak+%26+Aakanksha+Wedding&dates=20270127T070700Z/20270127T103700Z&location=Shree+Mauli+Mangal+Karyalay,+Mangasuli,+Belagavi';
+cal.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text=Vinayak+%26+Aakanksha+Wedding&dates=20270127T070700Z/20270127T103100Z&location=Shree+Mauli+Mangal+Karyalay,+Mangasuli,+Belagavi';
 function shower(n=26){const cols=['#e8590c','#f4a300','#f6a6b8','#fff'];for(let i=0;i<n;i++){const p=document.createElement('div');p.className='petal';const s=8+Math.random()*10;p.style.cssText+=`left:${Math.random()*100}vw;width:${s}px;height:${s*1.3}px;background:${cols[i%4]};border-radius:60% 0 60% 0;animation-duration:${3+Math.random()*3}s;--dx:${(Math.random()-.5)*160}px`;document.body.appendChild(p);setTimeout(()=>p.remove(),6500)}
 const t=document.getElementById('toast');if(n>10)t.textContent='Thank you! Your blessings mean the world to us.'}
 function copyAddr(b){navigator.clipboard&&navigator.clipboard.writeText('Shree Mauli Mangal Karyalay, Khandoba-Mangasuli Road, Near Pujari Petrol Pump, Mangasuli, Tq. Kagwad, Dist. Belagavi, Karnataka');b.textContent='Copied!';setTimeout(()=>b.textContent='Copy Address',1800)}
